@@ -1,0 +1,115 @@
+
+/* Expense Analytics Section */
+
+.expense-charts-section {
+  width: 100%;
+  margin: 30px 0;
+}
+
+.charts-heading {
+  margin-bottom: 22px;
+}
+
+.charts-heading h2 {
+  color: #30264b;
+  font-size: 23px;
+  margin: 0 0 8px;
+}
+
+.charts-heading p {
+  color: #88839b;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Charts Grid */
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* Individual Chart Card */
+
+.chart-card {
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #faf8ff,
+    #f5fffd
+  );
+  padding: 24px;
+  border-radius: 20px;
+  border: 1px solid #eee8fa;
+  box-shadow: 0 8px 25px rgba(114, 86, 201, 0.08);
+  min-width: 0;
+  transition: 0.3s ease;
+}
+
+.chart-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(114, 86, 201, 0.12);
+}
+
+.chart-card h3 {
+  color: #51416f;
+  font-size: 17px;
+  margin: 0 0 8px;
+}
+
+.chart-description {
+  color: #9992aa;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Chart Area */
+
+.chart-wrapper {
+  width: 100%;
+  height: 300px;
+  margin-top: 15px;
+}
+
+.chart-empty {
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #9992aa;
+  font-size: 14px;
+  text-align: center;
+}
+
+.charts-loading {
+  padding: 30px;
+  text-align: center;
+  color: #684bc0;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .expense-charts-section {
+    margin: 22px 0;
+  }
+
+  .charts-heading h2 {
+    font-size: 20px;
+  }
+
+  .chart-card {
+    padding: 18px;
+  }
+
+  .chart-wrapper {
+    height: 270px;
+  }
+}

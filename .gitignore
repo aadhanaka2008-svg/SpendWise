@@ -1,0 +1,6 @@
+
+# Ignore private files and dependencies
+ExpenseTrackerBE/.env
+ExpenseTrackerFE/.env
+**/node_modules/
+

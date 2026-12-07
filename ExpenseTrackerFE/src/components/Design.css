@@ -1,0 +1,61 @@
+body{
+    background-color: rgb(180, 198, 204);
+    color: antiquewhite;
+}
+
+.box
+{
+    background-color: burlywood;
+    color: black;
+    width: 30px;
+    border-radius: 30px;
+    border: double 2px rgb(238, 135, 0);
+    padding: 5px;
+    margin:  3px 10px 40px 30px;
+    transition: 2s;
+}
+
+.box:hover
+{
+    transition: 2s;
+    transform: translateX(100px);
+    transform: translateX(-100px);
+    transform: translateY(-100px);
+    transform: translateY(100px);
+    transform: translate(-100px,-100px);
+
+    transform: rotateX(36000deg);
+    transform: rotateY(-3600deg);
+
+    transform: rotateZ(360deg);
+
+    transform:scaleX(2);
+    transform:scaleY(2);
+
+    transform:skewX(-30deg);
+    transform:perspective(30px) skewY(30deg)
+}
+
+img
+{
+    height: 30px;
+    bottom: 0;
+    right: 0;
+    position: fixed;
+    animation: truck 10s infinite alternate;
+}
+
+@keyframes truck {
+    from
+    {
+        transform: translateX(0px);
+
+    }
+  
+    to
+    {
+        transform: translateX(-1000px);
+
+    }
+    
+}

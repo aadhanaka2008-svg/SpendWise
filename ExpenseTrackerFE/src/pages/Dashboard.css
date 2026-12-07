@@ -1,0 +1,68 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f6fc;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.dashboard-main {
+  flex: 1;
+  padding: 30px;
+  min-width: 0;
+  overflow-x: auto;
+}
+
+.dashboard-main h1 {
+  color: #30264b;
+  margin-bottom: 8px;
+}
+
+.welcome-text {
+  color: #88839b;
+  margin-bottom: 30px;
+}
+
+/* Mobile layout: retain desktop-style sidebar */
+@media (max-width: 768px) {
+  .dashboard-layout {
+    flex-direction: row;
+    min-width: 700px;
+  }
+
+  .dashboard-main {
+    padding: 18px;
+  }
+
+  .sidebar {
+    width: 200px;
+    min-width: 200px;
+    min-height: 100vh;
+    padding: 20px 12px;
+    border-right: 1px solid #eeeaf8;
+    border-bottom: none;
+  }
+
+  .sidebar .menu-item {
+    display: block;
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .sidebar .logo {
+    margin-bottom: 35px;
+  }
+
+  .sidebar .sidebar-bottom {
+    display: block;
+  }
+}

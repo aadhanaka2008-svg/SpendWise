@@ -1,0 +1,187 @@
+
+.expense-form-container {
+  background: linear-gradient(135deg, #ffffff, #f3efff, #eafaf7);
+  padding: 28px;
+  margin: 20px 0;
+  border-radius: 20px;
+  border: 1px solid #e8e0ff;
+  box-shadow: 0 10px 30px rgba(114, 86, 201, 0.12);
+  animation: slideDown 0.45s ease;
+  max-width: 650px;
+}
+
+.expense-form-container h2 {
+  color: #684bc0;
+  margin-bottom: 22px;
+}
+
+.expense-form-container input,
+.expense-form-container textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #ded6f5;
+  border-radius: 10px;
+  background: #ffffff;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.expense-form-container input:focus,
+.expense-form-container textarea:focus {
+  border-color: #8063d6;
+  box-shadow: 0 0 0 4px rgba(128, 99, 214, 0.12);
+  transform: translateY(-2px);
+}
+
+.expense-form-container textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.expense-form-container button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.expense-form-container button[type="submit"] {
+  background: linear-gradient(135deg, #8063d6, #35b6a2);
+  color: white;
+}
+
+.expense-form-container button[type="submit"]:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 15px rgba(114, 86, 201, 0.25);
+}
+
+.expense-form-container button[type="button"] {
+  background: #eee9ff;
+  color: #684bc0;
+}
+
+.expense-form-container button[type="button"]:hover {
+  background: #ded5ff;
+}
+
+.add-expense-btn {
+  background: linear-gradient(135deg, #8063d6, #35b6a2);
+  color: white;
+  border: none;
+  padding: 13px 23px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.3s ease;
+}
+
+.add-expense-btn:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(114, 86, 201, 0.25);
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .expense-form-container,
+  .expense-form-container *,
+  .add-expense-btn {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* Two-column expense form layout */
+
+.expense-form {
+  width: 100%;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group label {
+  color: #51416f;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e0d8f4;
+  border-radius: 12px;
+  background: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #8063d6;
+  box-shadow: 0 0 12px rgba(128, 99, 214, 0.15);
+  transform: translateY(-2px);
+}
+
+.full-width {
+  grid-column: span 2;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.form-actions button {
+  padding: 13px 22px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.form-actions button:first-child {
+  color: white;
+  background: linear-gradient(135deg, #8063d6, #35b6a2);
+}
+
+.form-actions button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(114, 86, 201, 0.2);
+}
+
+@media (max-width: 650px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width {
+    grid-column: span 1;
+  }
+}

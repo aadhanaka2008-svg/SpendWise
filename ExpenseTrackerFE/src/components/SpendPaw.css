@@ -1,0 +1,67 @@
+
+.kawaii-container {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 25px;
+  margin: 25px 0;
+  background: linear-gradient(135deg, #f5efff, #e9fbf7);
+  border: 1px solid #e5d8ff;
+  border-radius: 22px;
+  box-shadow: 0 8px 22px rgba(120, 90, 180, 0.1);
+}
+
+.kawaii-robot {
+  font-size: 85px;
+  animation: robot-bounce 2s ease-in-out infinite;
+}
+
+.kawaii-content {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 4px 12px rgba(120, 90, 180, 0.08);
+}
+
+.kawaii-content h2 {
+  color: #7955bd;
+  font-size: 20px;
+  margin: 0 0 10px;
+}
+
+.kawaii-content p {
+  color: #514767;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@keyframes robot-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@media (max-width: 600px) {
+  .kawaii-container {
+    gap: 12px;
+    padding: 15px;
+  }
+
+  .kawaii-robot {
+    font-size: 55px;
+  }
+
+  .kawaii-content h2 {
+    font-size: 16px;
+  }
+
+  .kawaii-content p {
+    font-size: 13px;
+  }
+}

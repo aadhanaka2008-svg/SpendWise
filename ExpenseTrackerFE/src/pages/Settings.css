@@ -1,0 +1,146 @@
+
+.settings-page {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f7f6fc;
+  font-family: Arial, sans-serif;
+}
+
+.settings-heading h1 {
+  color: #49346f;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.settings-heading p {
+  color: #88839b;
+  margin-bottom: 30px;
+}
+
+.settings-card {
+  background: #ffffff;
+  padding: 28px;
+  margin-bottom: 22px;
+  border-radius: 18px;
+  border: 1px solid #eee8fa;
+  box-shadow: 0 5px 18px rgba(80, 55, 130, 0.08);
+  max-width: 750px;
+}
+
+.settings-card h2 {
+  color: #49346f;
+  font-size: 20px;
+  margin-bottom: 22px;
+}
+
+.settings-avatar {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #8063d6, #b69ae9);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.settings-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.settings-field label {
+  color: #49346f;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.settings-field input {
+  padding: 13px;
+  border: 1px solid #ded5ef;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+}
+
+.settings-field input:focus {
+  border-color: #8063d6;
+  box-shadow: 0 0 5px rgba(128, 99, 214, 0.2);
+}
+
+.settings-field input:disabled {
+  background: #f2eff8;
+  color: #88839b;
+  cursor: not-allowed;
+}
+
+.settings-field small {
+  color: #999;
+  margin-top: 6px;
+}
+
+.settings-save-btn,
+.settings-logout-btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.settings-save-btn {
+  background: #8063d6;
+}
+
+.settings-save-btn:hover {
+  background: #6849bd;
+  transform: translateY(-2px);
+}
+
+.settings-card p {
+  color: #777;
+  line-height: 1.6;
+}
+
+.logout-card {
+  border-left: 5px solid #e58a8a;
+}
+
+.settings-logout-btn {
+  background: #e16c78;
+  margin-top: 10px;
+}
+
+.settings-logout-btn:hover {
+  background: #c94f60;
+}
+
+@media (max-width: 600px) {
+  .settings-page {
+    padding: 20px 14px;
+  }
+
+  .settings-card {
+    padding: 20px;
+  }
+
+  .settings-heading h1 {
+    font-size: 25px;
+  }
+}
+.settings-field input[type="password"] {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.settings-save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
