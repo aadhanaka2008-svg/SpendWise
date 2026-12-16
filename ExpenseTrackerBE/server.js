@@ -10,7 +10,7 @@ dotenv.config();
 
 const app = express();
 
-app.use(cors());
+app.use(cors({ origin:"https://spend-wise-eight-kappa.vercel.app" }));
 app.use(express.json());
 
 app.use("/api/expenses", expenseRoutes);
